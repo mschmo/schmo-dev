@@ -1,0 +1,8 @@
+<link rel="stylesheet" href="{{ .Site.BaseURL }}css/main.css">
+
+{{/* Check if the 'custom_css' parameter is set in the page's front matter */}}
+{{ with .Params.custom_css }}
+    {{ range . }}
+        <link rel="stylesheet" href="{{ .Site.BaseURL }}{{ printf "css/%s" . | relURL }}">
+    {{ end }}
+{{ end }}

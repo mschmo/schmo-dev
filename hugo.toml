@@ -1,0 +1,33 @@
+baseURL = 'https://schmo.dev/'
+languageCode = 'en-us'
+title = 'schmo.dev'
+theme = 'papermod'
+
+[params]
+  debug = false
+
+  [params.assets]
+    favicon = 'favicon.ico'
+
+[[menu.main]]
+  identifier = "contact"
+  name = "contact"
+  url = "/contact/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "tags"
+  name = "tags"
+  url = "/tags/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "github"
+  name = "github"
+  url = "https://github.com/mschmo/schmo-dev"
+  weight = 30
+
+[deployment]
+  [[deployment.targets]]
+    name = 'prod'
+    url = 's3://schmo.dev?region=us-east-2'

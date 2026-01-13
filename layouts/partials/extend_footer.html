@@ -1,0 +1,15 @@
+{{ if site.Params.debug }}
+    <div class="debug-output">
+        <p>. = {{ . }}</p>
+        <p>templates.Current.Filename = {{ templates.Current.Filename }}</p>
+        <p>.Params = {{ .Params }}</p>
+    </div>
+{{ end }}
+
+{{/* Check if the 'custom_js' parameter is set in the page's front matter */}}
+{{ with .Params.custom_js }}
+    {{/* Range through the list of script files */}}
+    {{ range . }}
+        <script src="{{ printf "/js/%s" . | relURL }}"></script>
+    {{ end }}
+{{ end }}

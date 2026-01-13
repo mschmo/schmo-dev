@@ -1,0 +1,11 @@
+# Generated files by hugo
+/public/
+/resources/_gen/
+hugo_stats.json
+/.hugo_build.lock
+
+# Editor/OS specific files
+.idea
+.vscode
+.DS_Store
+Thumbs.db
